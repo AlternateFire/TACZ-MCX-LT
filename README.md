@@ -4,6 +4,8 @@
 </p>
 <hr>
 
+**THIS MOD IS CURRENTLY IN INDEFINITE HIATUS** 
+
 TACZ Add-on which implements a rifle inspired by Sig Sauer's 3rd Generation MCX platform rifle. 
 This mod aims to replicate the weapon platform in the TAC:Zero mod with some additional attachments
 to fit the asthetic of the rifle.
